@@ -2,8 +2,8 @@
 
 <h2> Roadmap for SJC Floral Creations website </h2>
 <ol> 
+ <li> Change images to actual projects </li>
  <li> Complete the text on the website </li>
- <li> Give the enquiry forms the function to send inputted data to email address </li>
  <li> Deploy Website </li>
  <li> Give the 'Weddings-Events-Funerals' banner a function which makes it slide across the screen constantly </li>
  <li> Add a gallery of all interesting projects (not boquets, only wedding, funeral & event work) </li>
